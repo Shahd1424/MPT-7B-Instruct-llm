@@ -1,0 +1,5 @@
+transformers>=4.37
+torch
+accelerate
+fastapi
+uvicorn

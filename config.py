@@ -1,0 +1,1 @@
+MODEL_DIR = "models/MPT-7B-Instruct/mosaicml-mpt-7b-instruct-Q4_1"
